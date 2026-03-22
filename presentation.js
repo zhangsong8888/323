@@ -4,6 +4,7 @@ class PresentationSlider {
         this.currentIndex = 0;
         this.totalSlides = 10;
         this.slider = document.querySelector('.slider');
+        this.slides = document.querySelectorAll('.slide');
         this.prevBtn = document.getElementById('prevBtn');
         this.nextBtn = document.getElementById('nextBtn');
         this.progress = document.getElementById('progress');
@@ -20,6 +21,7 @@ class PresentationSlider {
         this.createProgressDots();
         this.bindEvents();
         this.updateUI();
+        this.bindScrollListener();
     }
 
     createProgressDots() {
@@ -67,16 +69,33 @@ class PresentationSlider {
         // Mouse wheel
         let wheelTimeout;
         document.addEventListener('wheel', (e) => {
-            e.preventDefault();
             clearTimeout(wheelTimeout);
             wheelTimeout = setTimeout(() => {
-                if (e.deltaY > 0 || e.deltaX > 0) {
-                    this.nextSlide();
-                } else if (e.deltaY < 0 || e.deltaX < 0) {
-                    this.prevSlide();
+                const scrollTop = this.slider.scrollTop;
+                const slideHeight = window.innerHeight;
+                const newIndex = Math.round(scrollTop / slideHeight);
+                
+                if (newIndex !== this.currentIndex && newIndex >= 0 && newIndex < this.totalSlides) {
+                    this.currentIndex = newIndex;
+                    this.updateUI();
                 }
-            }, 50);
-        }, { passive: false });
+            }, 100);
+        }, { passive: true });
+    }
+
+    bindScrollListener() {
+        this.slider.addEventListener('scroll', () => {
+            if (this.isAnimating) return;
+            
+            const scrollTop = this.slider.scrollTop;
+            const slideHeight = window.innerHeight;
+            const newIndex = Math.round(scrollTop / slideHeight);
+            
+            if (newIndex !== this.currentIndex && newIndex >= 0 && newIndex < this.totalSlides) {
+                this.currentIndex = newIndex;
+                this.updateUI();
+            }
+        }, { passive: true });
     }
 
     handleSwipe() {
@@ -112,16 +131,17 @@ class PresentationSlider {
         this.isAnimating = true;
         this.currentIndex = index;
         
-        // Update slider position
-        this.slider.style.transform = `translateX(-${this.currentIndex * 100}vw)`;
+        this.slides[index].scrollIntoView({ 
+            behavior: 'smooth', 
+            block: 'start',
+            inline: 'start'
+        });
         
-        // Update UI
         this.updateUI();
         
-        // Reset animation lock after transition
         setTimeout(() => {
             this.isAnimating = false;
-        }, 600);
+        }, 800);
     }
 
     updateUI() {

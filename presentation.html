@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>从 Vibe Coding 到 Harness Engineering</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="presentation.css">
+</head>
+<body>
+    <div class="slider">
+        <!-- Slide 0: 开场 -->
+        <section class="slide slide-0" id="slide-0">
+            <div class="slide-content center">
+                <div class="slide-tag">开场</div>
+                <h1 class="gradient-text">从 Vibe Coding<br>到 Harness Engineering</h1>
+                <p class="slide-subtitle">AI 编程范式革命</p>
+                <div class="intro-cards">
+                    <div class="intro-card">
+                        <div class="intro-icon">🔍</div>
+                        <div class="intro-text">我们正处在 AI 编程的哪个阶段？</div>
+                    </div>
+                    <div class="intro-card">
+                        <div class="intro-icon">💡</div>
+                        <div class="intro-text">Vibe Coding 到底是什么？</div>
+                    </div>
+                    <div class="intro-card">
+                        <div class="intro-icon">🚀</div>
+                        <div class="intro-text">为什么 Skill 才是团队规模化的关键？</div>
+                    </div>
+                    <div class="intro-card">
+                        <div class="intro-icon">🔮</div>
+                        <div class="intro-text">未来会走向何方？</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 1: 软件工程演进规律 -->
+        <section class="slide slide-1" id="slide-1">
+            <div class="slide-content">
+                <div class="slide-tag">01 / 演进规律</div>
+                <h1>软件工程演进规律</h1>
+                <p class="slide-subtitle">人越来越靠近意图，机器承担重复劳动</p>
+
+                <div class="evolution-section">
+                    <!-- SE 演进 -->
+                    <div class="evolution-block">
+                        <h3 class="evolution-title">
+                            <span class="evolution-icon">🏗️</span>
+                            软件工程演进
+                        </h3>
+                        <div class="timeline-v">
+                            <div class="timeline-item">
+                                <div class="timeline-dot se1"></div>
+                                <div class="timeline-content">
+                                    <div class="timeline-era">SE 1.0</div>
+                                    <div class="timeline-date">1960s - 2000s</div>
+                                    <div class="timeline-desc">瀑布 / 结构化时代</div>
+                                    <div class="timeline-tags">
+                                        <span class="tag">计划驱动</span>
+                                        <span class="tag">文档密集</span>
+                                        <span class="tag">线性流程</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot se2"></div>
+                                <div class="timeline-content">
+                                    <div class="timeline-era">SE 2.0</div>
+                                    <div class="timeline-date">2001 - 2023</div>
+                                    <div class="timeline-desc">敏捷与自动化时代</div>
+                                    <div class="timeline-tags">
+                                        <span class="tag">Scrum</span>
+                                        <span class="tag">DevOps</span>
+                                        <span class="tag">持续交付</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot se3 active"></div>
+                                <div class="timeline-content highlight">
+                                    <div class="timeline-era">SE 3.0</div>
+                                    <div class="timeline-date">2024+</div>
+                                    <div class="timeline-desc">智能化 / 智能体时代</div>
+                                    <div class="timeline-tags">
+                                        <span class="tag highlight">意图驱动</span>
+                                        <span class="tag highlight">AI 生成</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- 编程语言演进 -->
+                    <div class="evolution-block">
+                        <h3 class="evolution-title">
+                            <span class="evolution-icon">💻</span>
+                            编程语言演进
+                        </h3>
+                        <div class="lang-chips">
+                            <div class="lang-chip">
+                                <span class="lang-era">1940s</span>
+                                <span class="lang-name">机器码</span>
+                            </div>
+                            <div class="lang-arrow">→</div>
+                            <div class="lang-chip">
+                                <span class="lang-era">1950s</span>
+                                <span class="lang-name">汇编</span>
+                            </div>
+                            <div class="lang-arrow">→</div>
+                            <div class="lang-chip">
+                                <span class="lang-era">1957+</span>
+                                <span class="lang-name">高级语言</span>
+                            </div>
+                            <div class="lang-arrow highlight">→</div>
+                            <div class="lang-chip highlight">
+                                <span class="lang-era">现在</span>
+                                <span class="lang-name">自然语言</span>
+                            </div>
+                        </div>
+                        <div class="lang-examples">
+                            Fortran → LISP → COBOL → C → Python → Java → <strong>LLM</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="conclusion-box">
+                    <span class="conclusion-icon">→</span>
+                    每一次变革，都在降低人机之间的「翻译成本」
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 2: AI 编程的发展阶段 -->
+        <section class="slide slide-2" id="slide-2">
+            <div class="slide-content">
+                <div class="slide-tag">02 / 发展阶段</div>
+                <h1>AI 编程的发展阶段</h1>
+                <p class="slide-subtitle">我们正处于 L3 向 L4 跨越的拐点</p>
+
+                <div class="levels-grid">
+                    <div class="level-card">
+                        <div class="level-badge l1">L1</div>
+                        <div class="level-name">代码级续写</div>
+                        <div class="level-ability">行级/函数级补全</div>
+                        <div class="level-tools">
+                            <span class="tool-tag">所有 AI IDE 标配</span>
+                        </div>
+                        <div class="level-status done">✅ 已成熟</div>
+                    </div>
+                    <div class="level-card">
+                        <div class="level-badge l2">L2</div>
+                        <div class="level-name">任务级生成</div>
+                        <div class="level-ability">一句话生成 &lt;500 行代码</div>
+                        <div class="level-tools">
+                            <span class="tool-tag">Copilot</span>
+                            <span class="tool-tag">Cursor</span>
+                        </div>
+                        <div class="level-status done">✅ 已成熟</div>
+                    </div>
+                    <div class="level-card">
+                        <div class="level-badge l3">L3</div>
+                        <div class="level-name">项目级自动化</div>
+                        <div class="level-ability">跨文件分析、简单项目端到端</div>
+                        <div class="level-tools">
+                            <span class="tool-tag">Claude</span>
+                            <span class="tool-tag">OpenCode</span>
+                        </div>
+                        <div class="level-status doing">🔄 正在进行</div>
+                    </div>
+                    <div class="level-card highlight-card">
+                        <div class="level-badge l4">L4</div>
+                        <div class="level-name">AI 软件工程师</div>
+                        <div class="level-ability">独立完成全流程、具备工程师能力</div>
+                        <div class="level-tools">
+                            <span class="tool-tag">?</span>
+                        </div>
+                        <div class="level-status critical">🔴 临界点</div>
+                    </div>
+                    <div class="level-card">
+                        <div class="level-badge l5">L5</div>
+                        <div class="level-name">AI 开发团队</div>
+                        <div class="level-ability">多智能体分工协作</div>
+                        <div class="level-tools">
+                            <span class="tool-tag">?</span>
+                        </div>
+                        <div class="level-status future">⏳ 未来</div>
+                    </div>
+                </div>
+
+                <div class="insight-box">
+                    <div class="insight-title">💡 关键洞察</div>
+                    <div class="insight-content">
+                        <div class="insight-item">
+                            <span class="insight-label">L1-L3 解决：</span>
+                            <span class="insight-value">个人效率问题</span>
+                        </div>
+                        <div class="insight-item">
+                            <span class="insight-label">L4-L5 需要：</span>
+                            <span class="insight-value highlight">团队 AI 能力标准化</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 3: Vibe Coding 核心理念 -->
+        <section class="slide slide-3" id="slide-3">
+            <div class="slide-content">
+                <div class="slide-tag">03 / 核心理念</div>
+                <h1>Vibe Coding 核心理念</h1>
+                <p class="slide-subtitle">从"写代码"转向"指挥 AI 写代码"</p>
+
+                <div class="quote-box">
+                    <p>Vibe Coding 由 <strong>Andrej Karpathy</strong> 于 2025 年提出，用自然语言描述意图与效果，由 LLM 生成代码。</p>
+                </div>
+
+                <div class="concepts-grid">
+                    <div class="concept-card">
+                        <div class="concept-num">1</div>
+                        <div class="concept-title">Intent-First</div>
+                        <div class="concept-desc">不管语法API，管"要什么"</div>
+                        <div class="concept-value">降低门槛、聚焦业务</div>
+                    </div>
+                    <div class="concept-card">
+                        <div class="concept-num">2</div>
+                        <div class="concept-title">Augmentation</div>
+                        <div class="concept-desc">人是验收者，不是实现者</div>
+                        <div class="concept-value">效率提升 5-10 倍</div>
+                    </div>
+                    <div class="concept-card">
+                        <div class="concept-num">3</div>
+                        <div class="concept-title">Rapid Prototyping</div>
+                        <div class="concept-desc">先有灵感就动手，快速验证</div>
+                        <div class="concept-value">缩短反馈环</div>
+                    </div>
+                    <div class="concept-card">
+                        <div class="concept-num">4</div>
+                        <div class="concept-title">NL as Interface</div>
+                        <div class="concept-desc">自然语言是新的编程语言</div>
+                        <div class="concept-value">降低沟通成本</div>
+                    </div>
+                    <div class="concept-card">
+                        <div class="concept-num">5</div>
+                        <div class="concept-title">Iterative Refinement</div>
+                        <div class="concept-desc">接受黑盒，循环迭代优化</div>
+                        <div class="concept-value">速度优先</div>
+                    </div>
+                    <div class="concept-card">
+                        <div class="concept-num">6</div>
+                        <div class="concept-title">Vibe & Flow</div>
+                        <div class="concept-desc">编程回归创造乐趣</div>
+                        <div class="concept-value">提升创造力</div>
+                    </div>
+                </div>
+
+                <div class="vs-comparison">
+                    <div class="vs-item traditional">
+                        <div class="vs-title">传统编程</div>
+                        <div class="vs-desc">逐行手写、调试、优化</div>
+                    </div>
+                    <div class="vs-divider">VS</div>
+                    <div class="vs-item vibe">
+                        <div class="vs-title">Vibe Coding</div>
+                        <div class="vs-desc">自然语言描述、AI 生成</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 4: 实战 Demo -->
+        <section class="slide slide-4" id="slide-4">
+            <div class="slide-content">
+                <div class="slide-tag">04 / 实战演示</div>
+                <h1>🔴 实战 Demo</h1>
+                <p class="slide-subtitle">让所有人直观感受 Vibe Coding 的速度</p>
+
+                <div class="demo-container">
+                    <div class="demo-terminal">
+                        <div class="terminal-header">
+                            <div class="terminal-dots">
+                                <span></span><span></span><span></span>
+                            </div>
+                            <div class="terminal-title">Terminal - Vibe Coding Demo</div>
+                        </div>
+                        <div class="terminal-body">
+                            <div class="terminal-step">
+                                <span class="step-icon">🎯</span>
+                                <span class="step-text"><strong>需求：</strong>帮我做一个待办事项管理页面，要能增删改查，数据存在本地存储，用 Vue 写</span>
+                            </div>
+                            <div class="terminal-ai">
+                                <div class="ai-icon">🤖</div>
+                                <div class="ai-response">
+                                    <div class="ai-thinking">思考中...</div>
+                                    <div class="ai-progress">
+                                        <div class="progress-item">✓ 前端框架初始化 [0.3s]</div>
+                                        <div class="progress-item">✓ API 接口生成 [0.5s]</div>
+                                        <div class="progress-item">✓ 数据库表创建 [0.2s]</div>
+                                        <div class="progress-item active">✓ 正在打开浏览器...</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="demo-modify">
+                        <div class="modify-title">✏️ 现场修改</div>
+                        <div class="modify-prompt">
+                            <strong>改需求：</strong>把标题改成红色，加一个「按状态筛选」的功能
+                        </div>
+                        <div class="modify-result">
+                            <div class="result-item">✓ 标题颜色修改 [0.1s]</div>
+                            <div class="result-item">✓ 筛选功能添加 [0.3s]</div>
+                            <div class="result-item active">✓ 实时预览更新</div>
+                        </div>
+                    </div>
+
+                    <div class="demo-comparison">
+                        <div class="compare-item traditional">
+                            <div class="compare-title">传统开发</div>
+                            <div class="compare-steps">
+                                <span>改 HTML/CSS</span>
+                                <span>改 JS 逻辑</span>
+                                <span>测试验证</span>
+                                <span>部署上线</span>
+                            </div>
+                        </div>
+                        <div class="compare-divider">VS</div>
+                        <div class="compare-item vibe">
+                            <div class="compare-title">Vibe Coding</div>
+                            <div class="compare-steps highlight">
+                                <span>再讲一句话</span>
+                                <span class="done">AI 全搞定 ✅</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 5: Skills 高级用法 -->
+        <section class="slide slide-5" id="slide-5">
+            <div class="slide-content">
+                <div class="slide-tag">05 / Skills</div>
+                <h1>Skills 高级用法</h1>
+                <p class="slide-subtitle">Skill = 函数库之于代码，Skill 之于 AI 能力</p>
+
+                <div class="skill-definition-box">
+                    <div class="skill-formula">
+                        <span class="formula-item">函数库</span>
+                        <span class="formula-op">:</span>
+                        <span class="formula-desc">代码复用</span>
+                        <span class="formula-eq">=</span>
+                        <span class="formula-item highlight">Skill</span>
+                        <span class="formula-op">:</span>
+                        <span class="formula-desc highlight">AI 能力复用</span>
+                    </div>
+                </div>
+
+                <div class="skill-levels">
+                    <div class="skill-level-title">Skill 与 L1-L5 的关系</div>
+                    <div class="skill-level-grid">
+                        <div class="sl-item">
+                            <span class="sl-badge">L1-L2</span>
+                            <span class="sl-desc">单点能力增强</span>
+                        </div>
+                        <div class="sl-item">
+                            <span class="sl-badge">L3</span>
+                            <span class="sl-desc">项目级流程标准化</span>
+                        </div>
+                        <div class="sl-item highlight">
+                            <span class="sl-badge">L4</span>
+                            <span class="sl-desc">团队能力基线</span>
+                        </div>
+                        <div class="sl-item">
+                            <span class="sl-badge">L5</span>
+                            <span class="sl-desc">多智能体协作协议</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-examples">
+                    <div class="skill-example-title">官方 Skill 示例</div>
+                    <div class="skill-example-grid">
+                        <div class="example-card">
+                            <div class="example-icon">🔍</div>
+                            <div class="example-name">代码规范检查</div>
+                            <div class="example-desc">检查是否符合团队规范</div>
+                        </div>
+                        <div class="example-card">
+                            <div class="example-icon">🧪</div>
+                            <div class="example-name">自动生成单测</div>
+                            <div class="example-desc">根据代码生成测试用例</div>
+                        </div>
+                        <div class="example-card">
+                            <div class="example-icon">📄</div>
+                            <div class="example-name">接口文档生成</div>
+                            <div class="example-desc">从代码生成 OpenAPI 文档</div>
+                        </div>
+                        <div class="example-card">
+                            <div class="example-icon">🔧</div>
+                            <div class="example-name">代码重构</div>
+                            <div class="example-desc">按规范重构现有代码</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="next-hint">
+                    <span>下一章 → 手搓自定义 Skill</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 6: 手搓自定义 Skill -->
+        <section class="slide slide-6" id="slide-6">
+            <div class="slide-content">
+                <div class="slide-tag">06 / 手搓 Skill</div>
+                <h1>🔴 手搓自定义 Skill</h1>
+                <p class="slide-subtitle">让每个人用 AI 都产出统一标准的代码</p>
+
+                <div class="why-skill">
+                    <div class="why-title">为什么要手搓 Skill？</div>
+                    <div class="why-grid">
+                        <div class="why-item">
+                            <span class="why-icon">❌</span>
+                            <span class="why-text">官方 Skill 是通用的，不贴合团队</span>
+                        </div>
+                        <div class="why-item">
+                            <span class="why-icon">📋</span>
+                            <span class="why-text">团队有独特的命名规范</span>
+                        </div>
+                        <div class="why-item">
+                            <span class="why-icon">⚠️</span>
+                            <span class="why-text">踩过的坑反复出现</span>
+                        </div>
+                        <div class="why-item">
+                            <span class="why-icon">📚</span>
+                            <span class="why-text">业务规则分散在文档里</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="yaml-editor">
+                    <div class="editor-header">
+                        <span class="editor-title">SKILL.md 示例</span>
+                        <span class="editor-name">react-component-standard</span>
+                    </div>
+                    <div class="editor-body">
+                        <pre class="yaml-code"><span class="yaml-key">name:</span> <span class="yaml-value">react-component-standard</span>
+<span class="yaml-key">description:</span> <span class="yaml-value">React 组件标准化生成</span>
+
+<span class="yaml-key">trigger:</span>
+  - <span class="yaml-string">"生成 React 组件"</span>
+  - <span class="yaml-string">"写一个列表组件"</span>
+
+<span class="yaml-key">constraints:</span>
+  - <span class="yaml-string">必须使用 TypeScript</span>
+  - <span class="yaml-string">必须有 props 类型定义</span>
+  - <span class="yaml-string">文件名：index.tsx</span>
+
+<span class="yaml-key">steps:</span>
+  1. 创建组件文件 index.tsx
+  2. 导出 default
+  3. 添加类型定义
+
+<span class="yaml-key">acceptance:</span>
+  - TypeScript 编译通过
+  - props 有完整类型</pre>
+                    </div>
+                </div>
+
+                <div class="verify-result">
+                    <div class="verify-title">✅ 现场验证</div>
+                    <div class="verify-items">
+                        <span class="verify-item">TypeScript ✅</span>
+                        <span class="verify-item">props 类型 ✅</span>
+                        <span class="verify-item">index.tsx ✅</span>
+                        <span class="verify-item">JSDoc 注释 ✅</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 7: 多智能体协同 -->
+        <section class="slide slide-7" id="slide-7">
+            <div class="slide-content">
+                <div class="slide-tag">07 / 多智能体</div>
+                <h1>多智能体协同</h1>
+                <p class="slide-subtitle">未来趋势：从 AI 助手 → AI 团队</p>
+
+                <div class="multi-agent-definition">
+                    <p>多智能体协同 = 多个具备感知、决策、执行能力的 AI Agent，通过通信、分工、协商，共同完成复杂目标的系统。</p>
+                </div>
+
+                <div class="agent-pipeline">
+                    <div class="pipeline-title">AI 软件开发流水线</div>
+                    <div class="pipeline-flow">
+                        <div class="pipeline-node">需求 Agent</div>
+                        <div class="pipeline-arrow">→</div>
+                        <div class="pipeline-node">架构 Agent</div>
+                        <div class="pipeline-arrow">→</div>
+                        <div class="pipeline-node highlight">编码 Agent</div>
+                        <div class="pipeline-arrow">→</div>
+                        <div class="pipeline-node">测试 Agent</div>
+                        <div class="pipeline-arrow">→</div>
+                        <div class="pipeline-node">部署 Agent</div>
+                    </div>
+                </div>
+
+                <div class="agent-team">
+                    <div class="team-title">智能体团队</div>
+                    <div class="team-grid">
+                        <div class="team-role ceo">CEO Agent<br><span>战略决策</span></div>
+                        <div class="team-role cto">CTO Agent<br><span>技术架构</span></div>
+                        <div class="team-role coder">Coder Agent<br><span>代码实现</span></div>
+                        <div class="team-role qa">QA Agent<br><span>测试验证</span></div>
+                        <div class="team-role review">Review Agent<br><span>代码审查</span></div>
+                    </div>
+                </div>
+
+                <div class="relation-box">
+                    <div class="relation-title">Multi-Agent 与 Harness Engineering 的关系</div>
+                    <div class="relation-content">
+                        <div class="relation-item">
+                            <span class="rel-label">Multi-Agent</span>
+                            <span class="rel-desc">怎么让多个 AI 一起高效干活</span>
+                        </div>
+                        <div class="relation-item">
+                            <span class="rel-label">Harness Engineering</span>
+                            <span class="rel-desc">怎么加护栏、做验证、控风险</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 8: Harness Engineering -->
+        <section class="slide slide-8" id="slide-8">
+            <div class="slide-content">
+                <div class="slide-tag">08 / 理念升华</div>
+                <h1>Harness Engineering</h1>
+                <p class="slide-subtitle">驾驭 AI，而不是被 AI 带着跑</p>
+
+                <div class="harness-definition">
+                    <div class="harness-formula">
+                        <span class="hf-item">Harness</span>
+                        <span class="hf-eq">=</span>
+                        <span class="hf-item">护栏</span>
+                        <span class="hf-plus">+</span>
+                        <span class="hf-item">工具链</span>
+                        <span class="hf-plus">+</span>
+                        <span class="hf-item">验证闭环</span>
+                    </div>
+                </div>
+
+                <div class="three-pillars">
+                    <div class="pillar-card">
+                        <div class="pillar-icon">🛡️</div>
+                        <div class="pillar-title">AI 护栏</div>
+                        <div class="pillar-subtitle">Guardrails - 安全与合规底线</div>
+                        <div class="pillar-items">
+                            <div class="pi-item"><span class="pi-type">内容护栏</span>过滤有害/幻觉/隐私</div>
+                            <div class="pi-item"><span class="pi-type">合规护栏</span>遵守数据安全法</div>
+                            <div class="pi-item"><span class="pi-type">技术护栏</span>限制系统权限</div>
+                            <div class="pi-item"><span class="pi-type">业务护栏</span>确保符合业务逻辑</div>
+                        </div>
+                    </div>
+                    <div class="pillar-card">
+                        <div class="pillar-icon">⚙️</div>
+                        <div class="pillar-title">AI 工具链</div>
+                        <div class="pillar-subtitle">Toolchain - 规模化生产效率</div>
+                        <div class="pillar-items">
+                            <div class="pi-item"><span class="pi-type">接入层</span>统一对接大模型</div>
+                            <div class="pi-item"><span class="pi-type">编排层</span>AI 工作流编排</div>
+                            <div class="pi-item"><span class="pi-type">集成层</span>融入 DevOps</div>
+                            <div class="pi-item"><span class="pi-type">赋能层</span>prompt 模板库</div>
+                        </div>
+                    </div>
+                    <div class="pillar-card">
+                        <div class="pillar-icon">🔄</div>
+                        <div class="pillar-title">验证闭环</div>
+                        <div class="pillar-subtitle">Validation Loop - 质量保障</div>
+                        <div class="pillar-items">
+                            <div class="pi-item"><span class="pi-type">输入验证</span>请求合法性</div>
+                            <div class="pi-item"><span class="pi-type">输出校验</span>正确性、安全性</div>
+                            <div class="pi-item"><span class="pi-type">反馈迭代</span>收集失败案例</div>
+                            <div class="pi-item"><span class="pi-type">持续观测</span>监控性能准确率</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="role-evolution">
+                    <div class="role-title">工程师角色升级</div>
+                    <div class="role-flow">
+                        <div class="role-from">传统工程师<br><span>手写代码</span></div>
+                        <div class="role-arrow">→</div>
+                        <div class="role-to">Harness Engineer<br><span>设计 AI 工作环境</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 9: 结尾总结 -->
+        <section class="slide slide-9" id="slide-9">
+            <div class="slide-content center">
+                <div class="slide-tag">09 / 结语</div>
+                <h1>结语</h1>
+
+                <div class="final-quote">
+                    <p>无论 AI 如何发展，</p>
+                    <p>不变的是 <strong>持续学习、持续探索</strong>，</p>
+                    <p>主动适应新工作方式。</p>
+                </div>
+
+                <div class="final-message">
+                    我们不是被 AI 替代，<br>
+                    <span class="gradient-text">而是用 AI 变得更强。</span>
+                </div>
+
+                <div class="summary-grid">
+                    <div class="summary-card">
+                        <div class="summary-title">A. AI是革命</div>
+                        <div class="summary-from">Slide 1</div>
+                        <div class="summary-to">→ Slide 9</div>
+                    </div>
+                    <div class="summary-card">
+                        <div class="summary-title">B. Skill是关键</div>
+                        <div class="summary-from">Slide 5</div>
+                        <div class="summary-to">→ Slide 6 🔴</div>
+                    </div>
+                    <div class="summary-card">
+                        <div class="summary-title">C. 码农→架构师</div>
+                        <div class="summary-from">Slide 3</div>
+                        <div class="summary-to">→ Slide 8</div>
+                    </div>
+                </div>
+
+                <div class="thanks">
+                    谢谢大家
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav-bar">
+        <button class="nav-btn prev" id="prevBtn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M19 12H5M12 19l-7-7 7-7"/>
+            </svg>
+        </button>
+        <div class="progress-dots" id="progress"></div>
+        <button class="nav-btn next" id="nextBtn">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M5 12h14M12 5l7 7-7 7"/>
+            </svg>
+        </button>
+    </nav>
+
+    <!-- Slide Counter -->
+    <div class="slide-counter" id="slideCounter">
+        <span class="current">01</span>
+        <span class="separator">/</span>
+        <span class="total">10</span>
+    </div>
+
+    <!-- Keyboard Hint -->
+    <div class="keyboard-hint">
+        <span>← →</span> 或 <span>空格</span> 切换页面
+    </div>
+
+    <script src="presentation.js"></script>
+</body>
+</html>
